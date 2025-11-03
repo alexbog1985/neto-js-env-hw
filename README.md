@@ -1,4 +1,3 @@
-# Webpack5
+# Домашнее задание "Рабочее окружение"
 
-[Руководство по настройке Webpack](https://webpack.js.org/guides/)
-[Руководство по настройке GitHub Actions](https://docs.github.com/en/actions/quickstart)
+![CI](https://github.com//alexbog1985/neto-js-env-hw/actions/workflows/web.yml/badge.svg)
